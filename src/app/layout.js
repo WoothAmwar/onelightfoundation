@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata = {
   title: "One Light Foundation | Healthcare Equity & Empowerment",
   description:
-    "Track the One Light Foundation's journey championing equitable healthcare access and educational empowerment across Bangladesh and beyond.",
+    "Track The One Light Foundation's journey championing equitable healthcare access and educational empowerment across Bangladesh and beyond.",
   openGraph: {
     title: "One Light Foundation",
     description:

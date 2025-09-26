@@ -3,7 +3,7 @@ import SectionHeading from "@/components/section-heading";
 export const metadata = {
   title: "Initiatives | One Light Foundation",
   description:
-    "Capture the education and empowerment work that shaped the One Light Foundation before its healthcare expansion.",
+    "Capture the education and empowerment work that shaped The One Light Foundation before its healthcare expansion.",
 };
 
 const initiatives = [

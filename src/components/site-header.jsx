@@ -9,6 +9,7 @@ const navItems = [
   { href: "/medical-clinic", label: "Medical Clinic" },
   { href: "/initiatives", label: "Initiatives" },
   { href: "/media", label: "Media" },
+  { href: "/resume", label: "Resume"}
 ];
 
 export default function SiteHeader() {
@@ -18,7 +19,7 @@ export default function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/70">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-6 py-4 sm:flex-row sm:items-center sm:justify-between">
         <Link href="/" className="text-xl font-semibold tracking-tight text-emerald-700">
-          One Light Foundation
+          The One Light Foundation
         </Link>
         <nav className="flex flex-wrap items-center gap-2">
           {navItems.map((item) => {

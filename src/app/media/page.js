@@ -4,7 +4,7 @@ import ResourceList from "@/components/resource-list";
 export const metadata = {
   title: "Media | One Light Foundation",
   description:
-    "Aggregate news articles, recognition, and multimedia that share the One Light Foundation's story.",
+    "Aggregate news articles, recognition, and multimedia that share The One Light Foundation's story.",
 };
 
 const newsArticles = [
@@ -43,7 +43,7 @@ export default function MediaPage() {
       <SectionHeading
         eyebrow="Media"
         title="Press, recognition, and storytelling"
-        description="View articles that demonstrate public trust in the One Light Foundation."
+        description="View articles that demonstrate public trust in The One Light Foundation."
       />
 
       <section>

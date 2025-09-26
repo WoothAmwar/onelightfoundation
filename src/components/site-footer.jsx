@@ -14,7 +14,7 @@ export default function SiteFooter() {
         <div className="grid gap-8 sm:grid-cols-[2fr_1fr]">
           <div className="space-y-3">
             <p className="text-sm font-semibold uppercase tracking-wide text-emerald-700">
-              One Light Foundation
+              The One Light Foundation
             </p>
             <p className="max-w-xl text-sm text-slate-600">
               Advancing equitable healthcare access and educational empowerment
@@ -45,7 +45,7 @@ export default function SiteFooter() {
           </div>
         </div>
         <div className="mt-8 border-t border-slate-200 pt-4 text-xs text-slate-400">
-          (c) {new Date().getFullYear()} One Light Foundation. All rights reserved.
+          (c) {new Date().getFullYear()} The One Light Foundation. All rights reserved.
         </div>
       </div>
     </footer>

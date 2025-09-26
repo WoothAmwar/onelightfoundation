@@ -4,7 +4,7 @@ import SectionHeading from "@/components/section-heading";
 export const metadata = {
   title: "One Light Foundation | Healthcare Equity and Empowerment",
   description:
-    "Showcase Nur Sarah Kader's journey in founding the One Light Foundation",
+    "Showcase Nur Sarah Kader's journey in founding The One Light Foundation",
 };
 
 const stats = [
@@ -32,7 +32,7 @@ const focusAreas = [
   {
     title: "Foundation story",
     description:
-      "Discover how Nur Sarah Kader built the One Light Foundation to remove barriers for students and families in Bangladesh.",
+      "Discover how Nur Sarah Kader built The One Light Foundation to remove barriers for students and families in Bangladesh.",
     href: "/foundation",
   },
   {
@@ -67,7 +67,7 @@ export default function Home() {
             Lighting the path to equitable healthcare, one community at a time
           </h1>
           <p className="max-w-2xl text-lg text-slate-600">
-            Nur Sarah Kader founded the One Light Foundation (OLF) to remove barriers to
+            Nur Sarah Kader founded The One Light Foundation (OLF) to remove barriers to
             opportunity. What began as a high school effort focused on education
             and empowerment now drives large-scale healthcare access across
             Bangladesh, pairing clinical expertise with compassionate community

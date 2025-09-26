@@ -4,7 +4,7 @@ import ResourceList from "@/components/resource-list";
 export const metadata = {
   title: "Medical Clinic | One Light Foundation",
   description:
-    "Detail the One Light Foundation clinic model that delivers specialist care, diagnostics, and medications across Bangladesh.",
+    "Detail The One Light Foundation clinic model that delivers specialist care, diagnostics, and medications across Bangladesh.",
 };
 
 const clinicHighlights = [
