@@ -18,7 +18,7 @@ export default function SiteFooter() {
             </p>
             <p className="max-w-xl text-sm text-slate-600">
               Advancing equitable healthcare access and educational empowerment
-              for underserved communities across Bangladesh and beyond.
+              for underserved communities across Bangladesh.
             </p>
             <p className="text-xs text-slate-500">
               Built to support Nur Sarah Kader's continued philanthropic impact.

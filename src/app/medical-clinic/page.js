@@ -14,7 +14,7 @@ const clinicHighlights = [
       "Coordinated teams deliver diagnostics, specialist consults, and pharmacy support in one visit so patients leave with a plan and medication in hand.",
   },
   {
-    title: "Clinic specialties",
+    title: "10 Clinic specialties",
     description:
       "Family medicine, internal medicine, OB/GYN, pediatrics, endocrinology, nephrology, cardiology, orthopedics, ophthalmology, and dermatology.",
   },
@@ -27,34 +27,33 @@ const clinicHighlights = [
 
 const englishResources = [
   {
-    title: "Add English-language clinic coverage",
+    title: "Over a Thousand Patients Receive Free Medical Services in Faridganj",
     description:
-      "Link to articles, blogs, or partner summaries that explain the outreach model for English-speaking audiences.",
-    note: "Replace the placeholder URL with your link.",
+      "Organized on Friday (February 28) from 8:30 AM to 6:00 PM at the premises of Moulvibazar in Dhanua Bazar, Bangladesh.",
+    note: "The Daily Post",
+    url: "https://www.dailypost.net/national/over-a-thousand-patients-receive-free-medical-services-in-faridganj/14841"
   },
 ];
 
 const bengaliVideos = [
   {
-    title: "Bangla Video 1",
-    description: "Add a description in English or Bengali so visitors understand the focus of the video.",
-    note: "Update the URL field with the hosted video link.",
+    title: "Video: The Onelight Foundation, a voluntary organization, has organized a free medical camp in Chandpur",
+    description: "Facebook video posted by Channel i on February 28, one of the most watched television channels in Bangladesh",
+    note: "Channel I | 6k+ views",
+    url: "https://www.facebook.com/share/v/1KBwoScHUV"
   },
   {
-    title: "Bangla Video 2",
-    description: "Share patient stories, partner interviews, or clinic walkthroughs.",
-    note: "Update the URL field with the hosted video link.",
+    title: "Video 2: The Onelight Foundation, a voluntary organization, has organized a free medical camp in Chandpur",
+    description: "Facebook video posted by Channel i on March 1, one of the most watched television channels in Bangladesh",
+    note: "Channel I | 8k+ views",
+    url: "https://www.facebook.com/share/v/1BzeCenwLf"
   },
   {
-    title: "Bangla Video 3",
-    description: "Document specialty care or diagnostic services in action.",
-    note: "Update the URL field with the hosted video link.",
-  },
-  {
-    title: "Bangla Video 4",
-    description: "Highlight community feedback and volunteer experiences.",
-    note: "Update the URL field with the hosted video link.",
-  },
+    title: "Video 3: Thousands of patients get free medical care in Faridganj",
+    description: "Facebook video posted by news channel Bangladesher Khabor on March 1, who has over 29K followers on Facebook",
+    note: "Bangladesher Khabor | 1k+ views",
+    url: "https://www.facebook.com/share/v/1AJJ96PUcP/?mibextid=wwXIfr"
+  }
 ];
 
 export default function MedicalClinicPage() {
@@ -104,7 +103,7 @@ export default function MedicalClinicPage() {
           ))}
         </div>
       </section>
-
+{/* 
       <section className="rounded-3xl border border-slate-200 bg-white p-8 sm:p-10">
         <h3 className="text-2xl font-semibold text-slate-900">
           Spotlight: partnerships in action
@@ -119,13 +118,13 @@ export default function MedicalClinicPage() {
           <li>Note common diagnoses that inform future clinic planning.</li>
           <li>Capture quotes or reflections from physicians, patients, and volunteers.</li>
         </ul>
-      </section>
+      </section> */}
 
       <section>
         <SectionHeading
           eyebrow="Medical clinic"
           title="English-language coverage"
-          description="Add articles, blogs, and fundraising pages that explain the clinical model to English-speaking audiences."
+          description="Media coverage of OLF written in English"
         />
         <ResourceList items={englishResources} />
       </section>
@@ -134,7 +133,7 @@ export default function MedicalClinicPage() {
         <SectionHeading
           eyebrow="Video library"
           title="Bengali video stories"
-          description="Showcase multimedia content that centers patient voices and community partners."
+          description="Multimedia content of OLF that centers patient voices and community partners."
         />
         <ResourceList items={bengaliVideos} />
       </section>

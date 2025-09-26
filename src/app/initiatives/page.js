@@ -10,39 +10,39 @@ const initiatives = [
   {
     title: "Scholarship and college navigation",
     description:
-      "Designed workshops and one-on-one sessions that demystified applications, personal statements, and financial aid for high school classmates.",
+      "Revealed how students can better their education by improving support to their journey",
     impact:
-      "Helped first-generation students secure guidance counselors, tutors, and alumni mentors to stay on track for university admissions.",
-  },
-  {
-    title: "Empowerment circles",
-    description:
-      "Created peer-led groups that addressed confidence, leadership, and cultural pride while connecting teens with community role models.",
-    impact:
-      "Participants reported stronger public speaking skills and a clearer sense of belonging in academic spaces.",
+      "Helped high schoolers achieve their full potential.",
   },
   {
     title: "Chromatic poetry anthology",
     description:
       "Authored a Bengali American poetry collection published by Behula Bangla, celebrating identity and resilience.",
     impact:
-      "Earned national recognition and sparked literary discussions that tied art, advocacy, and wellbeing together.",
+      "Earned national recognition for my work that tied advocacy and wellbeing.",
+  },
+  {
+    title: "Professional Aspirations",
+    description:
+      "Working within the medical field and aspiring to be a doctor",
+    impact:
+      "Assisting medical professionals while caring for local communities",
   },
 ];
 
-const nextSteps = [
-  "Document how early education work informs bedside manner and patient advocacy.",
-  "Outline research interests that merge narrative medicine with community health.",
-  "Map new initiatives that connect clinic patients with scholarship or vocational resources.",
-];
+// const nextSteps = [
+//   "Document how early education work informs bedside manner and patient advocacy.",
+//   "Outline research interests that merge narrative medicine with community health.",
+//   "Map new initiatives that connect clinic patients with scholarship or vocational resources.",
+// ];
 
 export default function InitiativesPage() {
   return (
     <div className="space-y-16 sm:space-y-20">
       <SectionHeading
         eyebrow="Programs"
-        title="Early initiatives in education and empowerment"
-        description="Before college, OLF focused on student success, creative expression, and mentorship that honored Bangladeshi heritage."
+        title="Early initiatives in education and empowerment, and future work"
+        description="Before college, OLF focused on student success, creative expression, and mentorship that honored Bangladeshi heritage. Now, OLF does this and more."
       />
 
       <section className="grid gap-6 sm:grid-cols-3">
@@ -65,7 +65,7 @@ export default function InitiativesPage() {
         ))}
       </section>
 
-      <section className="rounded-3xl border border-emerald-100 bg-white p-8 sm:p-10">
+      {/* <section className="rounded-3xl border border-emerald-100 bg-white p-8 sm:p-10">
         <h3 className="text-2xl font-semibold text-slate-900">
           Behula Bangla spotlight: Chromatic
         </h3>
@@ -79,9 +79,9 @@ export default function InitiativesPage() {
           Add reviews, sales milestones, or speaking engagements related to the
           book to keep the literary impact current.
         </p>
-      </section>
+      </section> */}
 
-      <section>
+      {/* <section>
         <SectionHeading
           eyebrow="Looking ahead"
           title="Linking past programs to future care"
@@ -95,16 +95,16 @@ export default function InitiativesPage() {
             </li>
           ))}
         </ul>
-      </section>
+      </section> */}
 
-      <section className="rounded-3xl border border-slate-200 bg-white p-8 sm:p-10">
+      {/* <section className="rounded-3xl border border-slate-200 bg-white p-8 sm:p-10">
         <h3 className="text-xl font-semibold text-slate-900">Add new projects</h3>
         <p className="mt-4 text-sm text-slate-600">
           Use this page to archive lesson plans, volunteer logs, or future
           empowerment programs. Include external links to photo galleries, press
           coverage, or impact dashboards as they become available.
         </p>
-      </section>
+      </section> */}
     </div>
   );
 }

@@ -130,7 +130,7 @@ export default function FoundationPage() {
           </li>
           <li>Nationality: Bangladeshi American</li>
           <li>
-            Current focus: Applying to medical school while expanding community
+            Current focus: Expanding community
             health programs.
           </li>
           <li>
@@ -138,10 +138,10 @@ export default function FoundationPage() {
             mentorship for emerging philanthropists.
           </li>
         </ul>
-        <p className="mt-6 text-xs text-slate-500">
+        {/* <p className="mt-6 text-xs text-slate-500">
           Add academic milestones, research experiences, or volunteer hours here
           as the medical school application portfolio evolves.
-        </p>
+        </p> */}
       </section>
     </div>
   );
